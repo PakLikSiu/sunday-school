@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunday School Lessons</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Nunito:wght@500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream:#FFF8F0; --card:#FFFDF9; --line:#F0E6DA;
+    --espresso:#3D3028; --umber:#5C4A3A; --clay:#9B8A7A;
+    --sage:#B8C9A3; --deep-sage:#8FAF78; --sage-mist:#EEF4E8;
+    --blush:#E8B4B8; --honey:#FCEFD2; --amber:#E8C07A; --lavender-haze:#F0ECF5;
+    --shadow:0 2px 8px rgba(180,160,140,.15), 0 1px 3px rgba(180,160,140,.08);
+    --hand:'Caveat', cursive; --head:'Quicksand', 'Nunito', sans-serif; --body:'Nunito', system-ui, sans-serif;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    font-family:var(--body); font-weight:500; color:var(--espresso); line-height:1.6; font-size:17px;
+    background-color:var(--cream);
+    background-image:radial-gradient(rgba(92,74,58,.07) 1px, transparent 1.3px);
+    background-size:24px 24px;
+    min-height:100vh;
+  }
+  .wrap { max-width:560px; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  header { text-align:center; margin-bottom:2rem; }
+  header .hello { font-family:var(--hand); font-size:1.6rem; color:var(--umber); }
+  header h1 { font-family:var(--head); font-size:2.3rem; line-height:1.15; margin:.2rem 0 .5rem; }
+  header h1 span { background:linear-gradient(transparent 62%, var(--honey) 62%); padding:0 .15em; border-radius:6px; }
+  header p { color:var(--umber); }
+
+  .card {
+    position:relative; background:var(--card); border:1px solid var(--line); border-radius:22px;
+    padding:1.75rem 1.4rem 1.5rem; box-shadow:var(--shadow); margin-bottom:1.5rem;
+  }
+  .tape { position:absolute; width:96px; height:26px; background:rgba(184,201,163,.6); top:-11px; left:50%; transform:translateX(-50%) rotate(-3deg); border-radius:3px; }
+  .card .date { font-family:var(--hand); font-size:1.35rem; color:var(--clay); }
+  .card h2 { font-family:var(--head); font-size:1.5rem; line-height:1.25; margin:.1rem 0 .5rem; }
+  .card p { color:var(--umber); margin-bottom:1.25rem; }
+  .btns { display:flex; flex-direction:column; gap:.75rem; }
+  .btn {
+    display:flex; align-items:center; justify-content:center; gap:.5rem;
+    font-family:var(--head); font-weight:700; font-size:1.1rem; text-decoration:none;
+    padding:.95rem 1rem; border-radius:16px; border:2px solid transparent;
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:active { transform:scale(.98); }
+  .btn.open { background:var(--deep-sage); color:#fff; box-shadow:0 4px 0 #6f8f5a; }
+  .btn.save { background:var(--card); color:var(--espresso); border-color:var(--sage); }
+
+  .tips { background:var(--lavender-haze); border-radius:18px; padding:1.25rem 1.3rem; }
+  .tips h3 { font-family:var(--head); font-size:1.15rem; margin-bottom:.6rem; }
+  .tips ul { list-style:none; display:grid; gap:.7rem; }
+  .tips li { padding-left:1.7rem; position:relative; color:var(--umber); font-size:.97rem; }
+  .tips li::before { position:absolute; left:0; top:0; }
+  .tips li.a::before { content:"📱"; }
+  .tips li.b::before { content:"🍎"; }
+  .tips li.c::before { content:"🤖"; }
+  .tips b { color:var(--espresso); }
+  footer { text-align:center; font-family:var(--hand); font-size:1.3rem; color:var(--clay); margin-top:2rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="hello">welcome, friend ✿</div>
+    <h1><span>Sunday School</span> Lessons</h1>
+    <p>Tap a lesson to open it. You can also save a copy to your phone.</p>
+  </header>
+
+  <article class="card">
+    <div class="tape"></div>
+    <div class="date">December 6, 2026</div>
+    <h2>The Friendship Trail for Christian Dating</h2>
+    <p>Walk the trail one step at a time, then write your own notes along the way.</p>
+    <div class="btns">
+      <a class="btn open" href="lessons/friendship-trail.html">🌿 Open the lesson</a>
+      <a class="btn save" href="lessons/friendship-trail.html" download="friendship-trail.html">⬇️ Download to my phone</a>
+    </div>
+  </article>
+
+  <section class="tips">
+    <h3>Good to know</h3>
+    <ul>
+      <li class="a"><b>Easiest way:</b> tap “Open the lesson”. Your notes stay saved in this browser on your phone, so come back to this link anytime.</li>
+      <li class="b"><b>iPhone:</b> tap <b>Share</b> → <b>Add to Home Screen</b> to keep the lesson like an app. A downloaded copy goes to the Files app, but the Files preview can't run the interactive parts, so open it from the Home Screen instead.</li>
+      <li class="c"><b>Android:</b> “Download” saves the file to your Downloads folder. Open it with Chrome to use it.</li>
+    </ul>
+  </section>
+
+  <footer>see you on Sunday ♡</footer>
+</div>
+</body>
+</html>
